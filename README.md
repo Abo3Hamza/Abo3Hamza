@@ -21,7 +21,7 @@ I am **Ahmed Ramadan**, a dedicated **Computer Science student** and an aspiring
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,cpp,c,java,dotnet,html,css,js,mysql,sqlserver,visualstudio,vscode,git,github,postman" />
+    <img src="https://skillicons.dev/icons?i=cs,cpp,c,java,dotnet,html,css,js,mysql,visualstudio,vscode,git,github,postman" />
   </a>
 </p>
 
